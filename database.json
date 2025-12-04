@@ -1,0 +1,20 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Classic Milk Tea",
+      "description": "Traditional milk tea with fresh milk",
+      "price": 85,
+      "image": "https://images.unsplash.com/photo-1558857563-b1d6c0f7e1b8?w=400"
+    },
+    {
+      "id": "2",
+      "name": "Brown Sugar Milk Tea",
+      "description": "Rich brown sugar with creamy milk",
+      "price": 95,
+      "image": "https://images.unsplash.com/photo-1525385444068-1cb2d5e8b3f5?w=400"
+    }
+  ],
+  "orders": [],
+  "users": []
+}
